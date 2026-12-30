@@ -68,9 +68,7 @@ public class MoviesApiTest {
 
     @Test
     void createMovie_whenValid_returns201WithId() throws Exception {
-        String json = """
-                {"title":"Dark Knight","year":2010}
-                """;
+        String json = "{\"title\":\"Dark Knight\",\"year\":2010}";
 
         HttpRequest req = HttpRequest.newBuilder()
                 .uri(URI.create(BASE + "/movies"))
